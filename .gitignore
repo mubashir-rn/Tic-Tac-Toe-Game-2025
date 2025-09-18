@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+
+# node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+android/build/
+ios/build/
+ios/Pods/
+ios/*.xcodeproj/project.xcworkspace/
+ios/*.xcworkspace/
+osx/
+web-build/
+
+# Logs
+*.log
+
+# Buck
+.buckconfig.local
+buck-out/
+buck-cache/
+.buckd/
+
+# Metro
+.expo/
+.expo-shared/
+
+# Bundler
+vendor/bundle/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+
+# Misc
+*.iml
+.idea/
+.vscode/
